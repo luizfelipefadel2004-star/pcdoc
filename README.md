@@ -39,7 +39,14 @@ Para uma análise térmica mais precisa (CPU, pico, RAM, SSD):
 
 ## 🚀 Como usar
 
-**Com o Claude:** instale a skill (pasta `pcdoc/` com `SKILL.md` + `scripts/pcdoc.ps1`) e peça *"roda o PCdoc"* ou *"faz uma anamnese do meu PC"*.
+**Com o Claude Code (plugin, 1 comando):**
+```
+/plugin marketplace add luizfelipefadel2004-star/pcdoc
+/plugin install pcdoc@pcdoc
+```
+No Claude Code 2.1.275 ou mais novo, dá em um passo só: `/plugin install pcdoc --marketplace luizfelipefadel2004-star/pcdoc`. Depois é só pedir *"roda o PCdoc"* ou *"faz uma anamnese do meu PC"*.
+
+**Com o Claude (app/claude.ai):** baixe o repo como .zip e envie a pasta como skill (`SKILL.md` + `scripts/pcdoc.ps1`).
 
 **Sozinho:**
 ```powershell
