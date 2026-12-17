@@ -2,6 +2,8 @@
 
 > Seu notebook não morre do nada. Antes de a bateria estufar, de um capacitor queimar ou de o SSD sumir, o Windows já registrou os sinais. O PCdoc lê esses sinais em 3 minutos e entrega um painel com **nota de 0 a 100**, **o que está ruim**, **o risco de deixar como está** e **como resolver**.
 
+![Painel do PCdoc](docs/painel.png)
+
 Funciona como skill do Claude ou como script solto. É **só leitura**: não altera, não apaga e não instala nada. Não precisa baixar nenhum programa. Foi pensado para Dell, mas roda em qualquer PC com Windows 10 ou 11.
 
 ---
@@ -70,6 +72,10 @@ Set-ExecutionPolicy -Scope Process Bypass -Force
 
 ---
 
+![Prioridades, riscos e soluções](docs/prioridades.png)
+
+---
+
 ## 🔬 Cada dado coletado e por quê
 
 ### 1. Sistema
@@ -99,7 +105,7 @@ Set-ExecutionPolicy -Scope Process Bypass -Force
 |---|---|---|
 | Temperatura da CPU e pico | LibreHardwareMonitor (se houver), sensor ACPI da placa ou Dell Command Monitor | Acima de 95 °C há throttling e desgaste da solda e da pasta. |
 | Temperatura da GPU | `nvidia-smi` (vem no driver NVIDIA) | Sensor confiável sem instalar nada. |
-| **Calor em repouso** | Temperatura medida com a CPU abaixo de 20% e a GPU abaixo de 15% de uso | Como CPU e GPU dividem o mesmo dissipador, se a GPU passa de 60 °C ou a placa de 65 °C sem jogo aberto, é **poeira, pasta seca ou ventoinha**, e o alerta dispara cedo. |
+| **Calor em repouso** | Temperatura medida com a CPU abaixo de 35% e a GPU abaixo de 15% de uso | Como CPU e GPU dividem o mesmo dissipador, se a GPU passa de 60 °C ou a placa de 65 °C sem jogo aberto, é **poeira, pasta seca ou ventoinha**, e o alerta dispara cedo. |
 | Velocidade da ventoinha | Dell Command Monitor (se houver) | Ventoinha a 0 RPM sob carga é falha iminente. |
 | Fonte e confiabilidade de cada leitura | — | O painel mostra de onde veio cada número (alta ou média confiabilidade). |
 

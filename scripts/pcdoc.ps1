@@ -218,7 +218,7 @@ $cpuLoad = @(1..3 | ForEach-Object { (Get-CimInstance Win32_PerfFormattedData_Pe
 $cpuLoad = if ($cpuLoad.Count) { [math]::Round(($cpuLoad | Measure-Object -Average).Average, 0) } else { $null }
 $gpuUso = if ($R.termica.gpu_nvidia) { [double]$R.termica.gpu_nvidia.uso_pct } else { $null }
 $R.termica.cpu_carga_pct = $cpuLoad
-$emRepouso = ($cpuLoad -ne $null -and $cpuLoad -lt 20) -and ($gpuUso -eq $null -or $gpuUso -lt 15)
+$emRepouso = ($cpuLoad -ne $null -and $cpuLoad -lt 35) -and ($gpuUso -eq $null -or $gpuUso -lt 15)
 $R.termica.em_repouso = $emRepouso
 if ($emRepouso) {
   $refs = @()
