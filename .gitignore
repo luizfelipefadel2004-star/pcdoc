@@ -3,3 +3,4 @@ anamnese_*
 historico.csv
 *.json
 *.html
+!.claude-plugin/*.json

@@ -1,0 +1,10 @@
+{
+  "name": "pcdoc",
+  "version": "2.1.0",
+  "description": "Read-only Windows PC health check (battery, thermals, SMART, RAM, Wi-Fi, bloatware) that predicts hardware failures and builds an interactive dashboard with score, risks and fixes.",
+  "author": { "name": "luizfelipefadel2004-star", "url": "https://github.com/luizfelipefadel2004-star" },
+  "homepage": "https://github.com/luizfelipefadel2004-star/pcdoc",
+  "repository": "https://github.com/luizfelipefadel2004-star/pcdoc",
+  "license": "MIT",
+  "keywords": ["windows", "powershell", "diagnostics", "health-check", "dell", "laptop"]
+}

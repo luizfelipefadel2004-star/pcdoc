@@ -1,0 +1,12 @@
+{
+  "name": "pcdoc",
+  "description": "PCdoc: check-up de saúde do PC Windows que prevê falhas antes de virarem defeito.",
+  "owner": { "name": "luizfelipefadel2004-star", "url": "https://github.com/luizfelipefadel2004-star" },
+  "plugins": [
+    {
+      "name": "pcdoc",
+      "source": "./",
+      "description": "Read-only Windows PC health check with an interactive dashboard: 0-100 score, future risks and step-by-step fixes."
+    }
+  ]
+}
